@@ -9,3 +9,10 @@ out/
 *.lock
 .vscode/
 .agents/knowledge/keys.md
+
+# Secrets (Track 8 cleanup): never commit env files
+.env
+.env.*
+!.env.example
+!.env.test.example
+!.env.template
